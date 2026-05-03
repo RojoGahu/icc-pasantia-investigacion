@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio · ICC</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/navigation.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/search.css">
+</head>
+<body data-page="inicio"><div class="site-loader" data-site-loader aria-hidden="true"><div class="loader-orbit"><span></span><span></span><span></span></div><div class="loader-brand"><span>✦ ICC</span><small>cargando mapa</small></div></div>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+<div class="site-shell">
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html" aria-label="Ir al inicio"><span class="brand-star" aria-hidden="true">✦</span><span class="brand-sigla">ICC</span></a>
+      <nav class="nav-links" data-nav-links aria-label="Navegación principal">
+        <a class="nav-link" data-nav="inicio" href="index.html">inicio</a>
+        <a class="nav-link" data-nav="origen" href="origen.html">origen</a>
+        <a class="nav-link" data-nav="tensiones" href="tensiones.html">tensiones</a>
+        <a class="nav-link" data-nav="presente" href="presente.html">presente</a>
+        <a class="nav-link" data-nav="contextos" href="contextos.html">contextos</a>
+        <a class="nav-link" data-nav="practicas" href="practicas.html">prácticas</a>
+        <a class="nav-link" data-nav="explorar" href="explorar.html">explorar</a>
+      </nav>
+      <div class="nav-actions"><button class="search-trigger icon-only" data-open-search type="button" aria-label="Buscar en el sitio"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 21 21"></path></svg></button><button class="menu-toggle icon-only" data-menu-toggle type="button" aria-label="Abrir menú" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path></svg></button></div>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker"><span class="kicker-icon" aria-hidden="true">✦</span> Plataforma de investigación</span>
+          <h1>¿Cómo se entiende un campo que no cabe en una sola definición?</h1>
+          <p class="lead">Una plataforma para recorrer las <strong>Industrias Culturales y Creativas</strong> desde sus ideas, tensiones, cambios, contextos, prácticas y fuentes.</p>
+          <p class="lead">Aquí no se busca cerrar el concepto de ICC. <span class="flat-accent flat-green">Se busca hacerlo navegable.</span></p>
+          <div class="hero-actions">
+            <a class="btn btn-page btn-origen" href="origen.html"><span>Origen</span><span class="btn-icon" aria-hidden="true">⌁</span></a>
+            <a class="btn btn-page btn-explorar" href="explorar.html"><span>Explorar</span><span class="btn-icon" aria-hidden="true">⌕</span></a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Mapa interactivo del campo">
+          <div class="relation-map">
+            <svg class="relation-lines" viewBox="0 0 520 420" aria-hidden="true">
+              <!-- Red principal: entradas del sitio conectadas al centro -->
+              <path class="line-primary" d="M260 210 L124 82 L74 208 L156 326 L260 210 L364 328 L446 210 L394 82 L260 210" />
+              <path class="line-primary" d="M124 82 L394 82 L446 210 L364 328 L156 326 L74 208 Z" />
+              <!-- Conexiones cruzadas entre páginas -->
+              <path class="line-secondary" d="M124 82 L446 210 M394 82 L74 208 M156 326 L394 82 M364 328 L124 82 M74 208 L364 328 M446 210 L156 326" />
+              <!-- Nodos conceptuales conectados al campo -->
+              <path class="line-tertiary" d="M260 210 L222 56 M260 210 L298 56 M260 210 L98 334 M260 210 L420 334 M260 210 L176 142 M260 210 L342 142 M260 210 L260 384" />
+              <path class="line-tertiary" d="M222 56 L124 82 L176 142 L74 208 L98 334 L156 326 M298 56 L394 82 L342 142 L446 210 L420 334 L364 328" />
+              <!-- Curvas de relación para que se sienta como red y no como diagrama rígido -->
+              <path class="line-soft" d="M124 82 C210 142 308 144 394 82 M74 208 C170 260 350 260 446 210 M156 326 C220 374 300 374 364 328" />
+              <path class="line-soft" d="M222 56 C180 116 160 170 176 142 M298 56 C340 116 360 170 342 142 M98 334 C164 286 210 274 260 384 M420 334 C356 286 310 274 260 384" />
+              <!-- Malla fina de intersecciones -->
+              <path class="line-cross" d="M222 56 L446 210 M298 56 L74 208 M98 334 L342 142 M420 334 L176 142 M222 56 L364 328 M298 56 L156 326" />
+            </svg>
+            <a class="map-node node-center" style="--n:var(--text)" data-label="ICC" href="explorar.html?item=concepto-icc" aria-label="Abrir ICC"><span>✦</span></a>
+            <a class="map-node n-origen" style="--n:var(--orange)" data-label="Origen" href="origen.html" aria-label="Abrir Origen"><span>⌁</span></a>
+            <a class="map-node n-tensiones" style="--n:var(--magenta)" data-label="Tensiones" href="tensiones.html" aria-label="Abrir Tensiones"><span>⇄</span></a>
+            <a class="map-node n-presente" style="--n:var(--green)" data-label="Presente" href="presente.html" aria-label="Abrir Presente"><span>↯</span></a>
+            <a class="map-node n-contextos" style="--n:var(--orange-soft)" data-label="Contextos" href="contextos.html" aria-label="Abrir Contextos"><span>⌖</span></a>
+            <a class="map-node n-practicas" style="--n:var(--green-bright)" data-label="Prácticas" href="practicas.html" aria-label="Abrir Prácticas"><span>✺</span></a>
+            <a class="map-node n-explorar" style="--n:var(--magenta-hot)" data-label="Explorar" href="explorar.html" aria-label="Abrir Explorar"><span>⌕</span></a>
+            <a class="map-node n-valor" style="--n:var(--orange)" data-label="Valor" href="explorar.html?item=tension-valor-cultural-valor-economico" aria-label="Abrir Valor"><span>◇</span></a>
+            <a class="map-node n-trabajo" style="--n:var(--magenta)" data-label="Trabajo" href="explorar.html?item=concepto-trabajo-creativo" aria-label="Abrir Trabajo"><span>✚</span></a>
+            <a class="map-node n-territorio" style="--n:var(--orange-soft)" data-label="Territorio" href="explorar.html?item=tema-territorio" aria-label="Abrir Territorio"><span>⌾</span></a>
+            <a class="map-node n-plataformas" style="--n:var(--green)" data-label="Plataformas" href="explorar.html?item=concepto-plataformizacion" aria-label="Abrir Plataformas"><span>▣</span></a>
+            <a class="map-node n-derechos" style="--n:var(--green-bright)" data-label="Derechos" href="explorar.html?item=concepto-derechos-culturales" aria-label="Abrir Derechos"><span>§</span></a>
+            <a class="map-node n-mediacion" style="--n:var(--magenta-hot)" data-label="Mediación" href="explorar.html?item=concepto-mediacion" aria-label="Abrir Mediación"><span>↗</span></a>
+            <a class="map-node n-fuentes" style="--n:var(--blue-soft)" data-label="Fuentes" href="explorar.html?item=eje-fuentes" aria-label="Abrir Fuentes"><span>□</span></a>
+          </div>
+          <div class="visual-card relation-legend">
+            <div class="legend-head"><span class="legend-mark" aria-hidden="true">⌁</span><h3>Un campo de relaciones</h3></div>
+            <div class="legend-chips" aria-label="Ejes del mapa">
+              <span>ideas</span><span>tensiones</span><span>presente</span><span>territorios</span><span>prácticas</span><span>fuentes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact system-axis-section-v91" id="matriz-conceptual">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Matriz del prototipo</span><h2 class="section-title">Cinco ejes para recorrer el campo.</h2></div>
+          <p>La plataforma traduce el documento base en una navegación relacional: genealogía, campo hoy, debates, prácticas disciplinares y fuentes.</p>
+        </div>
+        <div class="system-axis-grid-v91 reveal">
+          <a class="system-axis-card-v91" style="--axis:var(--orange)" href="explorar.html?item=eje-genealogia"><span>⌁</span><small>Genealogía</small><h3>Origen</h3><p>De industria cultural a ICC y economía creativa.</p><em>Ver eje</em></a>
+          <a class="system-axis-card-v91" style="--axis:var(--green)" href="explorar.html?item=eje-campo-hoy"><span>↯</span><small>El campo hoy</small><h3>Presente + Contextos</h3><p>Dimensiones cultural, económica, laboral, política, digital y territorial.</p><em>Ver eje</em></a>
+          <a class="system-axis-card-v91" style="--axis:var(--magenta)" href="explorar.html?item=eje-debates-tensiones"><span>⇄</span><small>Debates y tensiones</small><h3>Conflictos del campo</h3><p>Valor, trabajo, plataformas, derechos, territorio y diversidad.</p><em>Ver eje</em></a>
+          <a class="system-axis-card-v91" style="--axis:var(--green-bright)" href="explorar.html?item=eje-icc-disciplina"><span>✺</span><small>ICC y mi disciplina</small><h3>Prácticas</h3><p>Sectores, oficios, mediaciones y formas de hacer.</p><em>Ver eje</em></a>
+          <a class="system-axis-card-v91" style="--axis:var(--magenta-hot)" href="explorar.html?item=eje-fuentes"><span>□</span><small>Fuentes</small><h3>Explorar</h3><p>Autores, conceptos, bibliografía, rutas y fichas exactas.</p><em>Ver eje</em></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Entradas</span><h2 class="section-title">El campo se recorre por entradas</h2></div>
+          <p>Las ICC mezclan cultura, economía, trabajo, tecnología, derechos, territorio y formas de creación. Por eso el sitio no las organiza como una definición única, sino como un sistema de entradas conectadas.</p>
+        </div>
+        <div class="entry-grid">
+          <a class="card entry-card entry-origen" style="--accent:var(--orange)" href="origen.html"><div class="entry-top"><span class="icon-badge"><svg viewBox="0 0 24 24"><path d="M12 3v18"></path><path d="M6 7h12"></path><path d="M8 12h8"></path><path d="M10 17h4"></path></svg></span><span class="chip">Genealogía</span></div><h3>Origen</h3><p>De dónde vienen las ideas que sostienen el campo.</p><span class="mini-action">Ver genealogía <span class="action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></span></span></a>
+          <a class="card entry-card entry-tensiones" style="--accent:var(--magenta)" href="tensiones.html"><div class="entry-top"><span class="icon-badge"><svg viewBox="0 0 24 24"><path d="M4 7h16"></path><path d="M7 7l-3 7h6L7 7Z"></path><path d="M17 7l-3 7h6l-3-7Z"></path><path d="M12 4v17"></path></svg></span><span class="chip">Conflictos</span></div><h3>Tensiones</h3><p>Los conflictos que atraviesan cultura, mercado, trabajo, tecnología y reconocimiento.</p><span class="mini-action">Ver tensiones <span class="action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></span></span></a>
+          <a class="card entry-card entry-presente" style="--accent:var(--green)" href="presente.html"><div class="entry-top"><span class="icon-badge"><svg viewBox="0 0 24 24"><path d="M13 2 5 13h6l-1 9 9-13h-6l1-7Z"></path></svg></span><span class="chip">Actualidad</span></div><h3>Presente</h3><p>Plataformas, datos, IA, circulación digital y nuevas formas de creación.</p><span class="mini-action">Ver presente <span class="action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></span></span></a>
+          <a class="card entry-card entry-contextos" style="--accent:var(--orange)" href="contextos.html"><div class="entry-top"><span class="icon-badge"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.3 7-12a7 7 0 0 0-14 0c0 6.7 7 12 7 12Z"></path><circle cx="12" cy="9" r="2.5"></circle></svg></span><span class="chip">Condiciones</span></div><h3>Contextos</h3><p>Las condiciones territoriales, institucionales y sociales donde ocurre el campo.</p><span class="mini-action">Ver contextos <span class="action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></span></span></a>
+          <a class="card entry-card entry-practicas" style="--accent:var(--green)" href="practicas.html"><div class="entry-top"><span class="icon-badge"><svg viewBox="0 0 24 24"><path d="M4 14l6-6 4 4 6-6"></path><path d="M5 20h14"></path><path d="M4 4h16"></path></svg></span><span class="chip">Hacer</span></div><h3>Prácticas</h3><p>Los sectores, disciplinas y formas de hacer que materializan las ICC.</p><span class="mini-action">Ver prácticas <span class="action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></span></span></a>
+          <a class="card entry-card entry-explorar" style="--accent:var(--green)" href="explorar.html"><div class="entry-top"><span class="icon-badge"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 21 21"></path><path d="M11 8v6"></path><path d="M8 11h6"></path></svg></span><span class="chip">Buscador</span></div><h3>Explorar</h3><p>El buscador para conectar conceptos, autores, fuentes, prácticas y rutas.</p><span class="mini-action">Buscar <span class="action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></span></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Rutas rápidas</span><h2 class="section-title">Entra por lo que necesitas</h2></div>
+          <p>Rutas compactas para entrar por una pregunta o interés.</p>
+        </div>
+        <div class="route-list">
+          <a class="route-row" style="--route:var(--orange)" href="explorar.html?item=ruta-genealogica-campo"><span class="route-icon">⌁</span><strong>Base conceptual</strong><div class="route-path"><span>Origen</span><i></i><span>Explorar</span></div><span class="route-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></span></a>
+          <a class="route-row" style="--route:var(--magenta)" href="explorar.html?item=ruta-critica-campo"><span class="route-icon">⇄</span><strong>Conflictos del campo</strong><div class="route-path"><span>Tensiones</span><i></i><span>Explorar</span></div><span class="route-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></span></a>
+          <a class="route-row" style="--route:var(--green)" href="explorar.html?item=ruta-transformacion-digital"><span class="route-icon">↯</span><strong>Transformación digital</strong><div class="route-path"><span>Presente</span><i></i><span>Prácticas</span></div><span class="route-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></span></a>
+          <a class="route-row" style="--route:var(--orange-soft)" href="explorar.html?item=ruta-territorial-colombia-bogota"><span class="route-icon">⌖</span><strong>Territorio y acceso</strong><div class="route-path"><span>Contextos</span><i></i><span>Explorar</span></div><span class="route-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></span></a>
+          <a class="route-row" style="--route:var(--green-bright)" href="explorar.html?item=eje-icc-disciplina"><span class="route-icon">✺</span><strong>Sectores y disciplinas</strong><div class="route-path"><span>Prácticas</span><i></i><span>Explorar</span></div><span class="route-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></span></a>
+          <a class="route-row" style="--route:var(--magenta-hot)" href="explorar.html?item=ruta-metodologica-prototipo"><span class="route-icon">✦</span><strong>Método y mediación</strong><div class="route-path"><span>Investigación</span><i></i><span>Rizoma</span></div><span class="route-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:28px">
+      <div class="container">
+        <div class="signature-panel signature-panel-v2">
+          <div class="signature-badge"><span aria-hidden="true">✦</span> Prototipo académico</div>
+          <p>Un mapa navegable para conectar investigación, cultura y creatividad.</p>
+          <div class="signature-meta"><span>MICC</span><i></i><span>Investigación</span><i></i><span>Universidad El Bosque</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div class="footer-card"><div class="footer-brand">ICC · Mapa de conocimiento</div><p class="footer-note">Un mapa navegable para comprender las ICC.</p></div>
+        <div class="footer-card"><p class="footer-title">Recorrido</p><div class="footer-links"><a href="index.html">inicio</a><a href="origen.html">origen</a><a href="tensiones.html">tensiones</a><a href="presente.html">presente</a><a href="contextos.html">contextos</a><a href="practicas.html">prácticas</a><a href="explorar.html">explorar</a></div></div>
+        <div class="footer-card"><p class="footer-title">Ejes y búsqueda</p><div class="footer-links"><a href="explorar.html?item=eje-genealogia">Genealogía</a><a href="explorar.html?item=eje-campo-hoy">Campo hoy</a><a href="explorar.html?item=eje-debates-tensiones">Tensiones</a><a href="explorar.html?item=eje-icc-disciplina">Prácticas</a><a href="explorar.html?item=eje-fuentes">Fuentes</a><a href="explorar.html?item=ruta-metodologica-prototipo">Método</a><a href="explorar.html?item=metodologia-traduccion-rizomatica">Rizoma</a><a href="explorar.html?item=concepto-valor-cultural">Valor</a><a href="explorar.html?item=tema-territorio">Territorio</a><a href="explorar.html?item=concepto-plataformizacion">Plataformas</a></div></div>
+      </div>
+      <div class="footer-credit"><div><strong>Pasantía en investigación · Maestría en Industrias Culturales y Creativas</strong><br>José Galindo Hurtado · Manuela Molina Góngora</div><div>Facultad de Creación y Comunicación · Universidad El Bosque · Bogotá, 2026</div></div>
+    </div>
+  </footer>
+</div>
+<div class="search-overlay" data-search-overlay role="dialog" aria-modal="true" aria-label="Buscar en el sitio">
+  <div class="search-panel">
+    <div class="search-panel-head">
+      <div><span class="search-kicker">Explorar</span><strong>Busca en el campo</strong></div>
+      <button class="search-close icon-only" data-close-search aria-label="Cerrar búsqueda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6 6 18"></path></svg></button>
+    </div>
+    <form class="global-search-form" data-global-search-form>
+      <div class="search-input-wrap">
+        <svg class="input-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M16.5 16.5 21 21"></path></svg>
+        <input class="global-search-input" data-global-search-input placeholder="valor cultural · plataformas · Bourdieu · diseño · territorio">
+        <button class="global-search-submit icon-only" type="submit" aria-label="Buscar en Explorar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></button>
+      </div>
+    </form>
+    <div class="search-suggestions"><p>Sugerencias rápidas</p><div class="suggestion-grid"><a href="explorar.html?item=concepto-valor-cultural">Valor cultural</a><a href="explorar.html?item=concepto-trabajo-creativo">Trabajo creativo</a><a href="explorar.html?item=concepto-plataformizacion">Plataformización</a><a href="explorar.html?item=tema-territorio">Territorio</a><a href="explorar.html?item=metodologia-traduccion-rizomatica">Rizoma</a><a href="explorar.html?item=autor-bourdieu">Bourdieu</a></div></div>
+  </div>
+</div>
+<script src="assets/js/data.js"></script><script src="assets/js/global.js"></script><script src="assets/js/search-overlay.js"></script><script src="assets/js/quick-panels.js"></script>
+</body>
+</html>
